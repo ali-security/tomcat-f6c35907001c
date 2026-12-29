@@ -414,7 +414,7 @@ class Http2UpgradeHandler extends AbstractStream implements InternalHttpUpgradeH
             StreamProcessor streamProcessor = discarded[0].getProcessor();
             stream.replace();
             streamProcessor.recycle();
-            stream.recycle();
+            stream.recycle(false);
         }
     }
 
